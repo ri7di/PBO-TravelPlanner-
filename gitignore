@@ -1,0 +1,53 @@
+# Build output
+target/
+out/
+build/
+bin/
+*.class
+*.jar
+*.war
+
+# IDE: IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# IDE: VS Code
+.vscode/
+.classpath
+.project
+.settings/
+
+# IDE: Eclipse / NetBeans
+nbproject/
+.factorypath
+
+# Maven / Gradle
+.mvn/wrapper/maven-wrapper.jar
+.gradle/
+dependency-reduced-pom.xml
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data runtime (simpan seed.json, abaikan data hasil jalan)
+data/*.json
+!data/seed.json
+data/*.db
+
+# Rahasia dan konfigurasi lokal
+.env
+*.key
+config.local.*
+
+# Temporary
+*.tmp
+*.bak
+*~

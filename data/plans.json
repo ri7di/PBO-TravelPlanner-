@@ -1,0 +1,276 @@
+[
+  {
+    "id": "PLAN-1",
+    "traveler": {
+      "id": "T1",
+      "name": "Andi Pratama",
+      "preferences": [
+        "BUDAYA",
+        "KULINER",
+        "ALAM"
+      ]
+    },
+    "destination": {
+      "id": "D1",
+      "name": "Yogyakarta Istimewa",
+      "city": "Yogyakarta",
+      "activities": [
+        {
+          "id": "A1",
+          "name": "Wisata Candi Prambanan",
+          "category": "BUDAYA",
+          "price": 75000.0,
+          "durationHours": 3
+        },
+        {
+          "id": "A2",
+          "name": "Sunset Pantai Parangtritis",
+          "category": "ALAM",
+          "price": 25000.0,
+          "durationHours": 3
+        },
+        {
+          "id": "A3",
+          "name": "Kuliner Gudeg Yu Djum",
+          "category": "KULINER",
+          "price": 60000.0,
+          "durationHours": 2
+        },
+        {
+          "id": "A4",
+          "name": "Belanja Batik Malioboro",
+          "category": "BELANJA",
+          "price": 150000.0,
+          "durationHours": 2
+        }
+      ]
+    },
+    "transportation": {
+      "airline": "Garuda Indonesia",
+      "baggageFee": 150000.0,
+      "id": "F1",
+      "name": "Garuda Indonesia GA-204",
+      "origin": "Jakarta",
+      "destination": "Yogyakarta",
+      "basePrice": 850000.0,
+      "departure": "2026-12-21T14:00:00",
+      "type": "Flight"
+    },
+    "accommodation": {
+      "breakfastIncluded": true,
+      "breakfastFee": 0.0,
+      "id": "H1",
+      "name": "Hotel Tentrem Yogyakarta",
+      "city": "Yogyakarta",
+      "pricePerNight": 750000.0,
+      "rating": 4.8,
+      "type": "Hotel"
+    },
+    "budget": {
+      "total": 8000000.0,
+      "spent": 0.0
+    },
+    "people": 2,
+    "nights": 2,
+    "roundTrip": true,
+    "days": [
+      {
+        "dayNumber": 1,
+        "activities": []
+      },
+      {
+        "dayNumber": 2,
+        "activities": [
+          {
+            "id": "A2",
+            "name": "Sunset Pantai Parangtritis",
+            "category": "ALAM",
+            "price": 25000.0,
+            "durationHours": 3
+          }
+        ]
+      }
+    ],
+    "status": "DRAFT"
+  },
+  {
+    "id": "PLAN-2",
+    "traveler": {
+      "id": "T-2",
+      "name": "Ryan",
+      "preferences": [
+        "KULINER",
+        "BUDAYA",
+        "ALAM"
+      ]
+    },
+    "destination": {
+      "id": "D2",
+      "name": "Pesona Pulau Bali",
+      "city": "Bali",
+      "activities": [
+        {
+          "id": "A5",
+          "name": "Snorkeling Nusa Dua",
+          "category": "ALAM",
+          "price": 250000.0,
+          "durationHours": 4
+        },
+        {
+          "id": "A6",
+          "name": "Tari Kecak Uluwatu",
+          "category": "BUDAYA",
+          "price": 150000.0,
+          "durationHours": 2
+        },
+        {
+          "id": "A7",
+          "name": "Seafood Tepi Pantai Jimbaran",
+          "category": "KULINER",
+          "price": 200000.0,
+          "durationHours": 2
+        },
+        {
+          "id": "A8",
+          "name": "Rafting Sungai Ayung",
+          "category": "PETUALANGAN",
+          "price": 300000.0,
+          "durationHours": 4
+        }
+      ]
+    },
+    "transportation": {
+      "airline": "Citilink",
+      "baggageFee": 120000.0,
+      "id": "F2",
+      "name": "Citilink QG-680",
+      "origin": "Jakarta",
+      "destination": "Bali",
+      "basePrice": 1100000.0,
+      "departure": "2026-12-21T14:00:00",
+      "type": "Flight"
+    },
+    "accommodation": {
+      "breakfastIncluded": false,
+      "breakfastFee": 120000.0,
+      "id": "H2",
+      "name": "Padma Resort Legian",
+      "city": "Bali",
+      "pricePerNight": 950000.0,
+      "rating": 4.9,
+      "type": "Hotel"
+    },
+    "budget": {
+      "total": 8000000.0,
+      "spent": 0.0
+    },
+    "people": 2,
+    "nights": 2,
+    "roundTrip": true,
+    "days": [
+      {
+        "dayNumber": 1,
+        "activities": [
+          {
+            "id": "A5",
+            "name": "Snorkeling Nusa Dua",
+            "category": "ALAM",
+            "price": 250000.0,
+            "durationHours": 4
+          }
+        ]
+      },
+      {
+        "dayNumber": 2,
+        "activities": []
+      }
+    ],
+    "status": "PERLU_TINJAU"
+  },
+  {
+    "id": "PLAN-3",
+    "traveler": {
+      "id": "T-3",
+      "name": "Diana",
+      "preferences": [
+        "KULINER",
+        "BUDAYA",
+        "ALAM"
+      ]
+    },
+    "destination": {
+      "id": "D2",
+      "name": "Pesona Pulau Bali",
+      "city": "Bali",
+      "activities": [
+        {
+          "id": "A5",
+          "name": "Snorkeling Nusa Dua",
+          "category": "ALAM",
+          "price": 250000.0,
+          "durationHours": 4
+        },
+        {
+          "id": "A6",
+          "name": "Tari Kecak Uluwatu",
+          "category": "BUDAYA",
+          "price": 150000.0,
+          "durationHours": 2
+        },
+        {
+          "id": "A7",
+          "name": "Seafood Tepi Pantai Jimbaran",
+          "category": "KULINER",
+          "price": 200000.0,
+          "durationHours": 2
+        },
+        {
+          "id": "A8",
+          "name": "Rafting Sungai Ayung",
+          "category": "PETUALANGAN",
+          "price": 300000.0,
+          "durationHours": 4
+        }
+      ]
+    },
+    "transportation": {
+      "airline": "Citilink",
+      "baggageFee": 120000.0,
+      "id": "F2",
+      "name": "Citilink QG-680",
+      "origin": "Jakarta",
+      "destination": "Bali",
+      "basePrice": 3000000.0,
+      "departure": "2026-12-21T07:30:00",
+      "type": "Flight"
+    },
+    "accommodation": {
+      "breakfastIncluded": false,
+      "breakfastFee": 120000.0,
+      "id": "H2",
+      "name": "Padma Resort Legian",
+      "city": "Bali",
+      "pricePerNight": 950000.0,
+      "rating": 4.9,
+      "type": "Hotel"
+    },
+    "budget": {
+      "total": 8000000.0,
+      "spent": 0.0
+    },
+    "people": 2,
+    "nights": 2,
+    "roundTrip": true,
+    "days": [
+      {
+        "dayNumber": 1,
+        "activities": []
+      },
+      {
+        "dayNumber": 2,
+        "activities": []
+      }
+    ],
+    "status": "PERLU_TINJAU"
+  }
+]

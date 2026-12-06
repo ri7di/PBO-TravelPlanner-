@@ -1,0 +1,241 @@
+/* Tema Smart Travel Planner: Primary Maroon (#7A1C2E) + Secondary Blush Rose (#FDF7F8) & Champagne Gold (#C9973E) */
+
+.root {
+    -fx-background-color: #FDF7F8;
+    -fx-font-family: "Segoe UI", "Inter", system-ui, sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: #2D141A;
+}
+
+.label {
+    -fx-text-fill: #2D141A;
+}
+
+.muted-label {
+    -fx-text-fill: #6E4E55;
+    -fx-font-size: 12px;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7A1C2E;
+}
+
+/* Header aplikasi */
+.app-header {
+    -fx-background-color: linear-gradient(to right, #5C1120, #7A1C2E, #8E2438);
+    -fx-border-color: #C9973E;
+    -fx-border-width: 0 0 2 0;
+}
+
+/* Kartu kontainer putih bersih dengan aksen border blush */
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10;
+    -fx-border-color: #E8D5DA;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(92, 17, 32, 0.08), 12, 0, 0, 3);
+}
+
+/* TabPane modern */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #F5E6EA;
+    -fx-border-color: #E2C8CF;
+    -fx-border-width: 0 0 1 0;
+}
+
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8 8 0 0;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+
+.tab-pane .tab:hover {
+    -fx-background-color: #ECD4DA;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #7A1C2E #E2C8CF transparent #E2C8CF;
+    -fx-border-width: 3 1 0 1;
+    -fx-border-radius: 8 8 0 0;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #6E4E55;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #7A1C2E;
+}
+
+.tab-pane:focused > .tab-header-area > .headers-region > .tab:selected .focus-indicator {
+    -fx-border-color: transparent;
+}
+
+/* Input fields & ComboBox */
+.text-field, .combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DFC4CB;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-padding: 5 8 5 8;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #7A1C2E;
+    -fx-border-width: 1.5;
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: #F7E8EB;
+    -fx-text-fill: #5C1120;
+}
+
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: #7A1C2E;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* CheckBox */
+.check-box .box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #B88B95;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #7A1C2E;
+    -fx-border-color: #7A1C2E;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #FFFFFF;
+}
+
+/* Tombol */
+.button {
+    -fx-background-radius: 7;
+    -fx-border-radius: 7;
+    -fx-padding: 8 16 8 16;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.primary-button {
+    -fx-background-color: #7A1C2E;
+    -fx-text-fill: #FFFFFF;
+}
+.primary-button:hover {
+    -fx-background-color: #5C1120;
+}
+.primary-button:pressed {
+    -fx-background-color: #450B17;
+}
+
+.secondary-button {
+    -fx-background-color: #F7E8EB;
+    -fx-text-fill: #7A1C2E;
+    -fx-border-color: #D8B4BD;
+}
+.secondary-button:hover {
+    -fx-background-color: #EDD3D9;
+}
+
+.accent-button {
+    -fx-background-color: #B45309;
+    -fx-text-fill: #FFFFFF;
+}
+.accent-button:hover {
+    -fx-background-color: #92400E;
+}
+
+.success-button {
+    -fx-background-color: #1E6F50;
+    -fx-text-fill: #FFFFFF;
+}
+.success-button:hover {
+    -fx-background-color: #15523B;
+}
+
+.danger-button {
+    -fx-background-color: #B91C1C;
+    -fx-text-fill: #FFFFFF;
+}
+.danger-button:hover {
+    -fx-background-color: #991B1B;
+}
+
+/* TableView dengan header maroon */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5CFD4;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #7A1C2E;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent rgba(255, 255, 255, 0.2) transparent transparent;
+    -fx-padding: 8 10 8 10;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-cell-size: 36px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #FDF8F9;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #FFFFFF;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #F2D8DE;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: #5C1120;
+}
+
+/* ListView */
+.list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5CFD4;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 4;
+}
+
+.list-view .list-cell {
+    -fx-padding: 8 10 8 10;
+    -fx-background-radius: 6;
+}
+
+.list-view .list-cell:hover {
+    -fx-background-color: #FDF2F4;
+}
+
+.list-view .list-cell:selected {
+    -fx-background-color: #F2D8DE;
+    -fx-text-fill: #5C1120;
+    -fx-font-weight: bold;
+}

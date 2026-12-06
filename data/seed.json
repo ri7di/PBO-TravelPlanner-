@@ -1,0 +1,373 @@
+{
+  "destinations": [
+    {
+      "id": "D1",
+      "name": "Yogyakarta Istimewa",
+      "city": "Yogyakarta",
+      "activities": [
+        {
+          "id": "A1",
+          "name": "Wisata Candi Prambanan",
+          "category": "BUDAYA",
+          "price": 75000,
+          "durationHours": 3
+        },
+        {
+          "id": "A2",
+          "name": "Sunset Pantai Parangtritis",
+          "category": "ALAM",
+          "price": 25000,
+          "durationHours": 3
+        },
+        {
+          "id": "A3",
+          "name": "Kuliner Gudeg Yu Djum",
+          "category": "KULINER",
+          "price": 60000,
+          "durationHours": 2
+        },
+        {
+          "id": "A4",
+          "name": "Belanja Batik Malioboro",
+          "category": "BELANJA",
+          "price": 150000,
+          "durationHours": 2
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "Pesona Pulau Bali",
+      "city": "Bali",
+      "activities": [
+        {
+          "id": "A5",
+          "name": "Snorkeling Nusa Dua",
+          "category": "ALAM",
+          "price": 250000,
+          "durationHours": 4
+        },
+        {
+          "id": "A6",
+          "name": "Tari Kecak Uluwatu",
+          "category": "BUDAYA",
+          "price": 150000,
+          "durationHours": 2
+        },
+        {
+          "id": "A7",
+          "name": "Seafood Tepi Pantai Jimbaran",
+          "category": "KULINER",
+          "price": 200000,
+          "durationHours": 2
+        },
+        {
+          "id": "A8",
+          "name": "Rafting Sungai Ayung",
+          "category": "PETUALANGAN",
+          "price": 300000,
+          "durationHours": 4
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "name": "Bandung Paris van Java",
+      "city": "Bandung",
+      "activities": [
+        {
+          "id": "A9",
+          "name": "Eksplor Kawah Putih Ciwidey",
+          "category": "ALAM",
+          "price": 90000,
+          "durationHours": 4
+        },
+        {
+          "id": "A10",
+          "name": "Pertunjukan Saung Angklung Udjo",
+          "category": "BUDAYA",
+          "price": 110000,
+          "durationHours": 2
+        },
+        {
+          "id": "A11",
+          "name": "Wisata Kuliner Jalan Braga",
+          "category": "KULINER",
+          "price": 85000,
+          "durationHours": 2
+        },
+        {
+          "id": "A12",
+          "name": "Belanja Factory Outlet Jalan Riau",
+          "category": "BELANJA",
+          "price": 200000,
+          "durationHours": 3
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "name": "Eksotika Lombok",
+      "city": "Lombok",
+      "activities": [
+        {
+          "id": "A13",
+          "name": "Hopping Island Gili Trawangan",
+          "category": "ALAM",
+          "price": 220000,
+          "durationHours": 5
+        },
+        {
+          "id": "A14",
+          "name": "Kunjungan Desa Adat Sade",
+          "category": "BUDAYA",
+          "price": 50000,
+          "durationHours": 2
+        },
+        {
+          "id": "A15",
+          "name": "Santap Ayam Taliwang Khas",
+          "category": "KULINER",
+          "price": 75000,
+          "durationHours": 2
+        },
+        {
+          "id": "A16",
+          "name": "Trekking Bukit Pergasingan",
+          "category": "PETUALANGAN",
+          "price": 175000,
+          "durationHours": 5
+        }
+      ]
+    }
+  ],
+  "transportations": [
+    {
+      "type": "Flight",
+      "id": "F1",
+      "name": "Garuda Indonesia GA-204",
+      "origin": "Jakarta",
+      "destination": "Yogyakarta",
+      "basePrice": 850000,
+      "departure": "2026-12-20T08:00:00",
+      "airline": "Garuda Indonesia",
+      "baggageFee": 150000
+    },
+    {
+      "type": "Train",
+      "id": "TR1",
+      "name": "KA Argo Lawu",
+      "origin": "Jakarta",
+      "destination": "Yogyakarta",
+      "basePrice": 450000,
+      "departure": "2026-12-20T09:00:00",
+      "travelClass": "EKSEKUTIF"
+    },
+    {
+      "type": "Bus",
+      "id": "B1",
+      "name": "Rosalia Indah Executive",
+      "origin": "Jakarta",
+      "destination": "Yogyakarta",
+      "basePrice": 250000,
+      "departure": "2026-12-20T19:00:00",
+      "operatorName": "Rosalia Indah"
+    },
+    {
+      "type": "Flight",
+      "id": "F2",
+      "name": "Citilink QG-680",
+      "origin": "Jakarta",
+      "destination": "Bali",
+      "basePrice": 1100000,
+      "departure": "2026-12-21T07:30:00",
+      "airline": "Citilink",
+      "baggageFee": 120000
+    },
+    {
+      "type": "Train",
+      "id": "TR2",
+      "name": "KA Argo Parahyangan",
+      "origin": "Jakarta",
+      "destination": "Bandung",
+      "basePrice": 180000,
+      "departure": "2026-12-22T08:30:00",
+      "travelClass": "BISNIS"
+    },
+    {
+      "type": "Flight",
+      "id": "F3",
+      "name": "Lion Air JT-650",
+      "origin": "Jakarta",
+      "destination": "Lombok",
+      "basePrice": 1050000,
+      "departure": "2026-12-23T10:00:00",
+      "airline": "Lion Air",
+      "baggageFee": 100000
+    }
+  ],
+  "accommodations": [
+    {
+      "type": "Hotel",
+      "id": "H1",
+      "name": "Hotel Tentrem Yogyakarta",
+      "city": "Yogyakarta",
+      "pricePerNight": 750000,
+      "rating": 4.8,
+      "breakfastIncluded": true,
+      "breakfastFee": 0
+    },
+    {
+      "type": "Hostel",
+      "id": "HS1",
+      "name": "Snooze Hostel Yogyakarta",
+      "city": "Yogyakarta",
+      "pricePerNight": 140000,
+      "rating": 4.4,
+      "bedPerRoom": 6
+    },
+    {
+      "type": "Hotel",
+      "id": "H2",
+      "name": "Padma Resort Legian",
+      "city": "Bali",
+      "pricePerNight": 950000,
+      "rating": 4.9,
+      "breakfastIncluded": false,
+      "breakfastFee": 120000
+    },
+    {
+      "type": "Hotel",
+      "id": "H3",
+      "name": "Hilton Bandung",
+      "city": "Bandung",
+      "pricePerNight": 650000,
+      "rating": 4.7,
+      "breakfastIncluded": true,
+      "breakfastFee": 0
+    },
+    {
+      "type": "Hostel",
+      "id": "HS2",
+      "name": "Lombok Beach Hostel",
+      "city": "Lombok",
+      "pricePerNight": 160000,
+      "rating": 4.3,
+      "bedPerRoom": 4
+    }
+  ],
+  "travelers": [
+    {
+      "id": "T1",
+      "name": "Andi Pratama",
+      "preferences": ["BUDAYA", "KULINER", "ALAM"]
+    }
+  ],
+  "plans": [
+    {
+      "id": "PLAN-1",
+      "traveler": {
+        "id": "T1",
+        "name": "Andi Pratama",
+        "preferences": ["BUDAYA", "KULINER", "ALAM"]
+      },
+      "destination": {
+        "id": "D1",
+        "name": "Yogyakarta Istimewa",
+        "city": "Yogyakarta",
+        "activities": [
+          {
+            "id": "A1",
+            "name": "Wisata Candi Prambanan",
+            "category": "BUDAYA",
+            "price": 75000,
+            "durationHours": 3
+          },
+          {
+            "id": "A2",
+            "name": "Sunset Pantai Parangtritis",
+            "category": "ALAM",
+            "price": 25000,
+            "durationHours": 3
+          },
+          {
+            "id": "A3",
+            "name": "Kuliner Gudeg Yu Djum",
+            "category": "KULINER",
+            "price": 60000,
+            "durationHours": 2
+          },
+          {
+            "id": "A4",
+            "name": "Belanja Batik Malioboro",
+            "category": "BELANJA",
+            "price": 150000,
+            "durationHours": 2
+          }
+        ]
+      },
+      "transportation": {
+        "type": "Flight",
+        "id": "F1",
+        "name": "Garuda Indonesia GA-204",
+        "origin": "Jakarta",
+        "destination": "Yogyakarta",
+        "basePrice": 850000,
+        "departure": "2026-12-20T08:00:00",
+        "airline": "Garuda Indonesia",
+        "baggageFee": 150000
+      },
+      "accommodation": {
+        "type": "Hotel",
+        "id": "H1",
+        "name": "Hotel Tentrem Yogyakarta",
+        "city": "Yogyakarta",
+        "pricePerNight": 750000,
+        "rating": 4.8,
+        "breakfastIncluded": true,
+        "breakfastFee": 0
+      },
+      "budget": {
+        "total": 8000000,
+        "spent": 0
+      },
+      "people": 2,
+      "nights": 2,
+      "roundTrip": true,
+      "days": [
+        {
+          "dayNumber": 1,
+          "activities": [
+            {
+              "id": "A1",
+              "name": "Wisata Candi Prambanan",
+              "category": "BUDAYA",
+              "price": 75000,
+              "durationHours": 3
+            },
+            {
+              "id": "A3",
+              "name": "Kuliner Gudeg Yu Djum",
+              "category": "KULINER",
+              "price": 60000,
+              "durationHours": 2
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "activities": [
+            {
+              "id": "A2",
+              "name": "Sunset Pantai Parangtritis",
+              "category": "ALAM",
+              "price": 25000,
+              "durationHours": 3
+            }
+          ]
+        }
+      ],
+      "status": "DRAFT"
+    }
+  ]
+}
