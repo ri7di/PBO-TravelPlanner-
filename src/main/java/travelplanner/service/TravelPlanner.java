@@ -190,7 +190,7 @@ public class TravelPlanner {
                                              List<Transportation> allTransport,
                                              List<Accommodation> allAccom) {
         String target = change.getTarget();
-        if (change.getType() == ChangeType.HARGA_NAIK) {
+        if (change.getType() == ChangeType.HARGA_BARU) {
             if (plan.getTransportation() != null && target.equals(plan.getTransportation().getId())) {
                 plan.getTransportation().setBasePrice(change.getNewPrice());
             } else if (plan.getAccommodation() != null && target.equals(plan.getAccommodation().getId())) {
