@@ -49,7 +49,7 @@ public class AlternativesScreen {
         statusHeader.setAlignment(Pos.CENTER_LEFT);
 
         changeTypeCombo = new ComboBox<>(FXCollections.observableArrayList(ChangeType.values()));
-        changeTypeCombo.getSelectionModel().select(ChangeType.HARGA_NAIK);
+        changeTypeCombo.getSelectionModel().select(ChangeType.HARGA_BARU);
         changeTypeCombo.setPrefWidth(280);
 
         targetCombo = new ComboBox<>();
@@ -164,9 +164,9 @@ public class AlternativesScreen {
         try {
             ChangeType type = changeTypeCombo.getValue();
             PlanChange change;
-            if (type == ChangeType.HARGA_NAIK) {
+            if (type == ChangeType.HARGA_BARU) {
                 double newPrice = Double.parseDouble(valueField.getText().trim());
-                change = new PlanChange(ChangeType.HARGA_NAIK, target.id, newPrice);
+                change = new PlanChange(ChangeType.HARGA_BARU, target.id, newPrice);
             } else {
                 if (!target.isTransport) {
                     throw new IllegalArgumentException("Perubahan jadwal keberangkatan hanya berlaku untuk transportasi.");
